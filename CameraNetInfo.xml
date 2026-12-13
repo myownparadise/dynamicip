@@ -6,6 +6,8 @@
 		<online>1</online>
 		<manufactures>HK</manufactures>
 		<streamurl>yb_qm</streamurl>
+		<Preview_ip6>http://jhzst.dedyn.io</Preview_ip6>
+		<Preview_ip6port>7038</Preview_ip6port>
 		<Preview_ip4>47.108.195.225</Preview_ip4>
 		<Preview_ip4port>7058</Preview_ip4port>
 	</camera>
@@ -15,6 +17,8 @@
 		<online>1</online>
 		<manufactures>HK</manufactures>
 		<streamurl>yb_hm</streamurl>
+		<Preview_ip6>http://jhzst.dedyn.io</Preview_ip6>
+		<Preview_ip6port>7038</Preview_ip6port>
 		<Preview_ip4>47.108.195.225</Preview_ip4>
 		<Preview_ip4port>7058</Preview_ip4port>
 	</camera>
@@ -24,6 +28,8 @@
 		<online>1</online>
 		<manufactures>HK</manufactures>
 		<streamurl>yb_yt</streamurl>
+		<Preview_ip6>http://jhzst.dedyn.io</Preview_ip6>
+		<Preview_ip6port>7038</Preview_ip6port>
 		<Preview_ip4>47.108.195.225</Preview_ip4>
 		<Preview_ip4port>7058</Preview_ip4port>
 	</camera>
